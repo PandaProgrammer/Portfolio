@@ -1,0 +1,36 @@
+{
+  "hero": {
+    "eyebrow": "Get In Touch",
+    "heading": "Contact Me",
+    "subtext": "Have a project in mind, a question, or just want to say hi? Drop me a message and I'll get back to you."
+  },
+  "form": {
+    "namePlaceholder": "Your Name",
+    "emailPlaceholder": "Your Email",
+    "subjectPlaceholder": "Subject",
+    "messagePlaceholder": "Your message...",
+    "submitLabel": "Send Message",
+    "successMessage": "Thanks for reaching out! I'll get back to you soon.",
+    "errorMessage": "Something went wrong. Please try again."
+  },
+  "social": {
+    "heading": "Find Me Online",
+    "links": [
+      {
+        "id": "facebook",
+        "label": "Facebook",
+        "url": "https://www.facebook.com/pandakayphotography"
+      },
+      {
+        "id": "instagram",
+        "label": "Instagram",
+        "url": "https://www.instagram.com/pandakayphotography"
+      },
+      {
+        "id": "linkedin",
+        "label": "LinkedIn",
+        "url": "https://www.linkedin.com/in/programmingpanda/"
+      }
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "hero": {
+    "eyebrow": "Portfolio",
+    "headline": "Kay's Portfolio",
+    "subheadline": "Developer · Technical Support Specialist · Photographer",
+    "photographyHiatus": "(On Hiatus Until 2027)",
+    "body": "Building things, solving problems, and occasionally making art.",
+    "ctaPrimary": "Check Out My Work",
+    "ctaSecondary": "Contact Me",
+    "socialProof": "13+ years in technical & customer service roles"
+  },
+  "about": {
+    "eyebrow": "About Me",
+    "heading": "Background & Skills",
+    "cards": [
+      {
+        "id": "education",
+        "title": "Education",
+        "body": "I have an Associate of Science in Computer Science and an Associate of Arts, both obtained at Glendale Community College in Arizona. During my studies, I gained expertise in programming languages such as Java, Python, and C++. I also took courses in web development and database management.",
+        "readMore": "Read More →"
+      },
+      {
+        "id": "work-experience",
+        "title": "Work Experience",
+        "body": "I have worked in customer service and technical roles for over 13 years. During my tenure at GoDaddy, I have gained extensive experience in troubleshooting software issues and some hardware issues, providing technical assistance to end-users, and managing incident tickets in ServiceNow and Jira. I have also created and continue to maintain knowledge base articles for colleagues and to enhance self-service options for end-users.",
+        "readMore": "Read More →"
+      },
+      {
+        "id": "what-sets-me-apart",
+        "title": "What Sets Me Apart",
+        "body": "What sets me apart is my ability to effectively communicate complex technical concepts to non-technical individuals and vice versa. I have a proven track record of delivering exceptional customer service, ensuring that end-users feel supported and their issues are resolved in a timely manner.",
+        "readMore": "Read More →"
+      }
+    ],
+    "tags": [
+      "ServiceNow",
+      "Jira",
+      "Technical Support",
+      "Knowledge Base",
+      "Customer Service"
+    ]
+  },
+  "portfolioCta": {
+    "eyebrow": "My Work",
+    "heading": "Check Out My Work",
+    "btn1": "My Creations",
+    "btn2": "My Photography",
+    "hiatus": "On Hiatus Until 2027"
+  },
+  "quote": {
+    "text": "Around here, however, we don't look backwards for very long. We keep moving forward, opening up new doors and doing new things… and curiosity keeps leading us down new paths.",
+    "attribution": "— Walt Disney"
+  }
+}

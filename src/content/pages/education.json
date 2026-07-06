@@ -1,0 +1,73 @@
+{
+  "hero": {
+    "eyebrow": "My Education",
+    "heading": "My Education"
+  },
+  "degrees": [
+    {
+      "id": "wgu-bsms",
+      "heading": "Accelerated BS and MS in Software Engineering",
+      "institution": "Western Governors University (WGU)",
+      "status": "In Progress",
+      "statusType": "active",
+      "body": "I am currently pursuing an Accelerated Bachelor's and Master's Degree in Software Engineering at Western Governors University (WGU). This program combines undergraduate and graduate-level coursework, allowing me to build advanced skills in software development, system architecture, and engineering principles while progressing efficiently toward both degrees.",
+      "notableProject": ""
+    },
+    {
+      "id": "gcc-ascs",
+      "heading": "Associate of Science in Computer Science",
+      "institution": "Glendale Community College (GCC-AZ)",
+      "status": "Graduated 2021",
+      "statusType": "complete",
+      "body": "I graduated in December 2021 with my Associate of Science in Computer Science from Glendale Community College in Arizona. The two-year program provided a solid foundation in programming, data structures, computer architecture, and basic operating systems. It also included essential math courses like calculus and discrete mathematics, along with general education in English, science, and the humanities.",
+      "notableProject": "One of the most memorable was a team effort to build a Lego robot called 'Poop Scoop.' The robot was designed to be remotely controlled and could pick up waste using a bag attached to its claws, making the cleanup process less messy."
+    },
+    {
+      "id": "gcc-aa",
+      "heading": "Associate of Arts",
+      "institution": "Glendale Community College (GCC-AZ)",
+      "status": "Graduated 2021",
+      "statusType": "complete",
+      "body": "Alongside my Associate of Science in Computer Science, I also earned an Associate of Arts from Glendale Community College in Arizona. This degree broadened my academic foundation with coursework in the humanities, social sciences, and communication — complementing my technical studies with a well-rounded liberal arts education.\n\nOne of the highlights of this program was studying American Sign Language. While I'm at a beginner level, learning ASL gave me a deeper appreciation for the deaf and hard-of-hearing community and opened my eyes to the importance of accessible communication. I also completed several communication courses that have had a lasting impact on how I connect with others — whether I'm explaining a complex technical concept to a developer or breaking it down in plain language for someone non-technical.",
+      "notableProject": ""
+    }
+  ],
+  "certifications": {
+    "heading": "Certifications",
+    "items": [
+      {
+        "id": "google-it",
+        "title": "Google IT Support Specialization",
+        "obtained": "Obtained August 2025"
+      },
+      {
+        "id": "google-pm",
+        "title": "Google Project Management: Specialization",
+        "obtained": "Obtained August 2025"
+      }
+    ]
+  },
+  "highlights": {
+    "heading": "Highlight Experiences",
+    "cards": [
+      {
+        "id": "intro-education",
+        "title": "Introduction to Education",
+        "body": "Volunteered at Heritage Elementary School with a 5th-grade class. This experience taught me the importance of being a role model and support system for students."
+      },
+      {
+        "id": "asl",
+        "title": "American Sign Language",
+        "body": "Multiple semesters interacting with the deaf and hard-of-hearing community, deepening my understanding of deaf culture and accessibility."
+      }
+    ]
+  },
+  "quote": {
+    "text": "Oh yes, the past can hurt. But from the way I see it, you can either run from it or learn from it.",
+    "attribution": "— Rafiki, The Lion King"
+  },
+  "cta": {
+    "label": "Work Experience",
+    "href": "/work-experience"
+  }
+}

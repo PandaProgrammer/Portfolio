@@ -1,0 +1,61 @@
+{
+  "hero": {
+    "eyebrow": "Photography Portfolio",
+    "heading": "This is my Photography Portfolio",
+    "subheading": "See my skills with a camera.",
+    "location": "I am based in the Phoenix/Mesa area of Arizona.",
+    "cta": "Contact Me",
+    "hiatus": "Photography is currently on hiatus until 2027."
+  },
+  "albums": [
+    {
+      "id": "kiddo-ash",
+      "title": "My Muse: My Kiddo Ash... <3",
+      "slot": "pages/photography/album-kiddo-ash"
+    },
+    {
+      "id": "kristyn",
+      "title": "My Partner for Life, Kristyn",
+      "slot": "pages/photography/album-kristyn"
+    },
+    {
+      "id": "pets",
+      "title": "The 4 legged kind of FUN!",
+      "slot": "pages/photography/album-pets"
+    },
+    {
+      "id": "world-lens",
+      "title": "The World through My Lens",
+      "slot": "pages/photography/album-world-lens"
+    },
+    {
+      "id": "jack-jack",
+      "title": "6 Months... Jack-Jack Style!",
+      "slot": "pages/photography/album-jack-jack"
+    },
+    {
+      "id": "pups-nana",
+      "title": "The Pups and Nana",
+      "slot": "pages/photography/album-pups-nana"
+    },
+    {
+      "id": "headshots",
+      "title": "Headshots",
+      "slot": "pages/photography/album-headshots"
+    },
+    {
+      "id": "birthday-mermaid",
+      "title": "A Birthday Party for a little mermaid!",
+      "slot": "pages/photography/album-birthday-mermaid"
+    },
+    {
+      "id": "kelly-jackie",
+      "title": "Kelly, Jackie, and BB!",
+      "slot": "pages/photography/album-kelly-jackie"
+    }
+  ],
+  "closing": {
+    "text": "Like what you see?",
+    "cta": "Contact Me"
+  }
+}

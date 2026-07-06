@@ -1,0 +1,51 @@
+{
+  "hero": {
+    "eyebrow": "Coding Portfolio",
+    "heading": "My Creations"
+  },
+  "projects": [
+    {
+      "id": "kristyn-kay",
+      "title": "Kristyn & Kay",
+      "description": "See my wedding website",
+      "href": "http://ourcolorfuladventure2021.com/",
+      "buttonLabel": "View Project",
+      "disabled": false
+    },
+    {
+      "id": "primavera",
+      "title": "A Tribute to Primavera Online High School",
+      "description": "See the first website I built",
+      "href": "https://codepen.io/PandaProgrammer/full/grVmgO",
+      "buttonLabel": "View Project",
+      "disabled": false
+    },
+    {
+      "id": "xianthium",
+      "title": "Xianthium",
+      "description": "See the text-based game I made in College",
+      "href": "https://github.com/PandaProgrammer/Xianthium.git",
+      "buttonLabel": "View on GitHub",
+      "disabled": false
+    },
+    {
+      "id": "russalee",
+      "title": "Remembering Russalee",
+      "description": "See the site I built for a family member who passed",
+      "href": "https://rememberingrussalee.com/",
+      "buttonLabel": "View Project",
+      "disabled": false
+    }
+  ],
+  "links": {
+    "heading": "Links",
+    "github": {
+      "label": "GitHub",
+      "href": "https://github.com/PandaProgrammer"
+    },
+    "linkedin": {
+      "label": "LinkedIn",
+      "href": "https://www.linkedin.com/in/programmingpanda"
+    }
+  }
+}

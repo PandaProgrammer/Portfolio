@@ -1,0 +1,112 @@
+{
+  "hero": {
+    "eyebrow": "About My Life",
+    "heading": "About My Life",
+    "intro": "Hello there! My name is Kay. I'm a proud wife and mother, happily married to my wonderful wife and blessed with a bright kid who constantly amazes me. Our journey together as a family has been filled with love, growth, and endless adventures."
+  },
+  "interests": {
+    "eyebrow": "My Interests",
+    "heading": "What I Love",
+    "cards": [
+      {
+        "id": "programming",
+        "title": "Programming",
+        "body": "My love for programming runs deep. It's not just a hobby; it's a creative outlet that allows me to bring ideas to life through the power of technology. The ever-evolving world of coding keeps me on my toes, and I find immense satisfaction in solving complex problems and developing software that can make a positive impact.",
+        "linkText": "You can read more on how I got started here",
+        "linkHref": "/coding-portfolio"
+      },
+      {
+        "id": "reading",
+        "title": "Reading",
+        "body": "Reading has always been a passion of mine. There's something magical about getting lost in the pages of a book, exploring new worlds, and experiencing the lives of fascinating characters. Whether it's fiction, non-fiction, or a captivating mystery, you can often find me with a book in hand.",
+        "linkText": "",
+        "linkHref": ""
+      },
+      {
+        "id": "movies",
+        "title": "Movies",
+        "body": "Movies are another great source of joy for me. I cherish the art of storytelling through film and appreciate how it can transport us to different times, places, and emotions. From thought-provoking dramas to action-packed blockbusters, I enjoy a wide range of genres and I am always up for a movie night with my family.",
+        "linkText": "",
+        "linkHref": ""
+      },
+      {
+        "id": "photography",
+        "title": "Photography",
+        "body": "Photography holds a special place in my heart as I started learning about and practicing it in high school. I have always loved capturing special moments both in my life and in others.",
+        "linkText": "You can read more about my journey here",
+        "linkHref": "/photography-portfolio",
+        "hireText": "As of April 2025, you can hire me for a photo shoot here",
+        "hireHref": "/contact"
+      }
+    ]
+  },
+  "closing": {
+    "body": "Learning is a lifelong pursuit for me. Whether it's acquiring a new skill, delving into a fresh topic, or simply exploring the wonders of the world, I thrive on the process of discovery. I believe that learning keeps the mind sharp and opens doors to endless possibilities. As a whole, I cherish the beautiful tapestry of life and all of its intricate threads. I'm excited to continue this incredible journey with my loving wife and our amazing child, exploring the world, learning, and growing together. Life is an adventure, and I'm grateful for every moment of it."
+  },
+  "recognitions": {
+    "eyebrow": "Recognitions",
+    "heading": "Awards & Recognitions",
+    "items": [
+      {
+        "id": "authentically-me",
+        "title": "Authentically Me: Meet Kay Piotrowski",
+        "year": "2023",
+        "issuer": "GoDaddy.com",
+        "description": "Featured in GoDaddy's \"Authentically Me\" spotlight series, celebrating employees who bring their full selves to work and inspire others through their story.",
+        "linkText": "Read Full Article",
+        "linkHref": "https://www.godaddy.com/resources/news/authentically-me-meet-kay-piotrowski"
+      },
+      {
+        "id": "ohhey-gay",
+        "title": "This GoDaddy Developer Says a Personal Website on .Gay Can Bolster Your Professional Career",
+        "year": "2023",
+        "issuer": "OhHey.gay",
+        "description": "Featured in OhHey.gay discussing how building a personal website on a .gay domain can strengthen your professional identity and career.",
+        "linkText": "Read Full Article",
+        "linkHref": "https://www.ohhey.gay/blog/this-godaddy-developer-says-a-personal-website-on-gay-can-bolster-your-professional-career"
+      },
+      {
+        "id": "domains-registry",
+        "title": "This GoDaddy Developer Says a Personal Website on .Gay Can Bolster Your Professional Career",
+        "year": "2023",
+        "issuer": "Domains.Registry.GoDaddy",
+        "description": "Cross-published on the GoDaddy Domains Registry blog, highlighting Kay's perspective on personal branding and the power of owning your own corner of the web.",
+        "linkText": "Read Full Article",
+        "linkHref": "https://domains.registry.godaddy/blog/this-godaddy-developer-says-a-personal-website-on-gay-can-bolster-your-professional-career"
+      },
+      {
+        "id": "q3-rockstar-2023",
+        "title": "Q3 Rockstar Award",
+        "year": "2023",
+        "issuer": "GoDaddy",
+        "description": "Awarded for outstanding customer service performance and consistently high NPS (Net Promoter Survey) scores throughout the quarter.",
+        "linkText": "",
+        "linkHref": ""
+      },
+      {
+        "id": "nps-excellence",
+        "title": "Consistent NPS Excellence",
+        "year": "2021 – Present",
+        "issuer": "GoDaddy",
+        "description": "Maintained months of high Net Promoter Survey scores, reflecting a sustained commitment to exceptional customer experience.",
+        "linkText": "",
+        "linkHref": ""
+      },
+      {
+        "id": "pilot-program",
+        "title": "Pilot Program Contributor",
+        "year": "2021",
+        "issuer": "GoDaddy",
+        "description": "Selected as part of a pilot program that successfully transitioned into a permanent team, demonstrating adaptability and a willingness to innovate.",
+        "linkText": "",
+        "linkHref": ""
+      }
+    ]
+  },
+  "cta": {
+    "heading": "Contact Me",
+    "body": "If you have a project in mind or just want to say hi, feel free to get in touch with me. I am always open to new opportunities and collaborations!",
+    "buttonLabel": "Reach Out",
+    "buttonHref": "/contact"
+  }
+}

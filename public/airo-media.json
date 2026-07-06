@@ -1,0 +1,338 @@
+{
+  "pages/home/hero-bg": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1382502446",
+    "searchQuery": "dark abstract code texture digital background",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2215014446",
+      "https://img1.wsimg.com/isteam/getty/2195080768"
+    ],
+    "userModified": false,
+    "createdAt": "2026-06-25T19:24:42.024Z",
+    "lastUpdated": "2026-06-25T19:24:42.024Z",
+    "gettyId": "1382502446",
+    "alternativeGettyIds": [
+      "2215014446",
+      "2195080768"
+    ],
+    "requestedSize": {
+      "width": 1920,
+      "height": 1080,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "moods": "dramatic,bold",
+    "graphicalStyles": "photography"
+  },
+  "pages/home/portfolio-cta-bg": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2260463768",
+    "searchQuery": "dark moody code programming technology background",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2239578704",
+      "https://img1.wsimg.com/isteam/getty/2195080768"
+    ],
+    "userModified": false,
+    "createdAt": "2026-06-25T19:24:43.291Z",
+    "lastUpdated": "2026-06-25T19:24:43.291Z",
+    "gettyId": "2260463768",
+    "alternativeGettyIds": [
+      "2239578704",
+      "2195080768"
+    ],
+    "requestedSize": {
+      "width": 1920,
+      "height": 600,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "moods": "dramatic,bold",
+    "graphicalStyles": "photography"
+  },
+  "pages/personal-life/desk-lifestyle": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2182501816",
+    "searchQuery": "cozy reading coding desk lifestyle flat lay books coffee warm light",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2258793553",
+      "https://img1.wsimg.com/isteam/getty/1175024292",
+      "https://img1.wsimg.com/isteam/getty/1454361086"
+    ],
+    "userModified": false,
+    "createdAt": "2026-06-25T20:46:58.298Z",
+    "lastUpdated": "2026-06-25T20:46:58.298Z",
+    "gettyId": "2182501816",
+    "alternativeGettyIds": [
+      "2258793553",
+      "1175024292",
+      "1454361086"
+    ],
+    "requestedSize": {
+      "width": 1200,
+      "height": 600,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "moods": "warm,natural",
+    "graphicalStyles": "photography"
+  },
+  "pages/education/workspace-bg": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2219251715",
+    "searchQuery": "dark moody coding workspace desk study laptop night minimal",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2154226919",
+      "https://img1.wsimg.com/isteam/getty/1493766976",
+      "https://img1.wsimg.com/isteam/getty/1296662505"
+    ],
+    "userModified": false,
+    "createdAt": "2026-06-25T20:49:42.352Z",
+    "lastUpdated": "2026-06-25T20:49:42.352Z",
+    "gettyId": "2219251715",
+    "alternativeGettyIds": [
+      "2154226919",
+      "1493766976",
+      "1296662505"
+    ],
+    "requestedSize": {
+      "width": 1200,
+      "height": 500,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "moods": "dramatic,bold",
+    "graphicalStyles": "photography"
+  },
+  "pages/photography/album-kiddo-ash": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2168421898",
+    "searchQuery": "candid child portrait warm outdoor natural light family photography",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/527169695",
+      "https://img1.wsimg.com/isteam/getty/2201292524"
+    ],
+    "userModified": false,
+    "createdAt": "2026-06-25T20:54:29.650Z",
+    "lastUpdated": "2026-06-25T20:54:29.650Z",
+    "gettyId": "2168421898",
+    "alternativeGettyIds": [
+      "527169695",
+      "2201292524"
+    ],
+    "requestedSize": {
+      "width": 600,
+      "height": 500,
+      "fit": "cover"
+    },
+    "orientations": "square,vertical",
+    "moods": "warm,natural",
+    "graphicalStyles": "photography",
+    "numberOfPeople": "one",
+    "ageOfPeople": "child"
+  },
+  "pages/photography/album-kristyn": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2169850230",
+    "searchQuery": "romantic couple portrait warm golden hour lifestyle photography",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1266784034",
+      "https://img1.wsimg.com/isteam/getty/1510722849"
+    ],
+    "userModified": false,
+    "createdAt": "2026-06-25T20:54:31.674Z",
+    "lastUpdated": "2026-06-25T20:54:31.674Z",
+    "gettyId": "2169850230",
+    "alternativeGettyIds": [
+      "1266784034",
+      "1510722849"
+    ],
+    "requestedSize": {
+      "width": 600,
+      "height": 500,
+      "fit": "cover"
+    },
+    "orientations": "square,vertical",
+    "moods": "warm,natural",
+    "graphicalStyles": "photography",
+    "numberOfPeople": "two"
+  },
+  "pages/photography/album-pets": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/623607738",
+    "searchQuery": "playful dog pet portrait candid outdoor fun photography",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2281357012",
+      "https://img1.wsimg.com/isteam/getty/2184053439"
+    ],
+    "userModified": false,
+    "createdAt": "2026-06-25T20:54:33.265Z",
+    "lastUpdated": "2026-06-25T20:54:33.265Z",
+    "gettyId": "623607738",
+    "alternativeGettyIds": [
+      "2281357012",
+      "2184053439"
+    ],
+    "requestedSize": {
+      "width": 600,
+      "height": 500,
+      "fit": "cover"
+    },
+    "orientations": "square",
+    "moods": "natural,vivid",
+    "graphicalStyles": "photography"
+  },
+  "pages/photography/album-world-lens": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2242177890",
+    "searchQuery": "landscape travel nature scenic photography Arizona desert Southwest",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2230209223",
+      "https://img1.wsimg.com/isteam/getty/1469510156"
+    ],
+    "userModified": false,
+    "createdAt": "2026-06-25T20:54:35.327Z",
+    "lastUpdated": "2026-06-25T20:54:35.327Z",
+    "gettyId": "2242177890",
+    "alternativeGettyIds": [
+      "2230209223",
+      "1469510156"
+    ],
+    "requestedSize": {
+      "width": 600,
+      "height": 500,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "moods": "dramatic,natural",
+    "graphicalStyles": "photography"
+  },
+  "pages/photography/album-jack-jack": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1401594450",
+    "searchQuery": "baby six months milestone portrait studio warm soft light",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1420188162",
+      "https://img1.wsimg.com/isteam/getty/2061104326"
+    ],
+    "userModified": false,
+    "createdAt": "2026-06-25T20:54:36.808Z",
+    "lastUpdated": "2026-06-25T20:54:36.808Z",
+    "gettyId": "1401594450",
+    "alternativeGettyIds": [
+      "1420188162",
+      "2061104326"
+    ],
+    "requestedSize": {
+      "width": 600,
+      "height": 500,
+      "fit": "cover"
+    },
+    "orientations": "square,vertical",
+    "moods": "warm,natural",
+    "graphicalStyles": "photography",
+    "numberOfPeople": "one",
+    "ageOfPeople": "baby"
+  },
+  "pages/photography/album-pups-nana": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1972721418",
+    "searchQuery": "senior woman with dogs family pet portrait warm home",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2212671059",
+      "https://img1.wsimg.com/isteam/getty/1437131127"
+    ],
+    "userModified": false,
+    "createdAt": "2026-06-25T20:54:38.733Z",
+    "lastUpdated": "2026-06-25T20:54:38.733Z",
+    "gettyId": "1972721418",
+    "alternativeGettyIds": [
+      "2212671059",
+      "1437131127"
+    ],
+    "requestedSize": {
+      "width": 600,
+      "height": 500,
+      "fit": "cover"
+    },
+    "orientations": "square",
+    "moods": "warm,natural",
+    "graphicalStyles": "photography"
+  },
+  "pages/photography/album-headshots": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1450789952",
+    "searchQuery": "professional headshot portrait studio clean background business",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/919046356",
+      "https://img1.wsimg.com/isteam/getty/1349012069"
+    ],
+    "userModified": false,
+    "createdAt": "2026-06-25T20:54:41.173Z",
+    "lastUpdated": "2026-06-25T20:54:41.173Z",
+    "gettyId": "1450789952",
+    "alternativeGettyIds": [
+      "919046356",
+      "1349012069"
+    ],
+    "requestedSize": {
+      "width": 600,
+      "height": 500,
+      "fit": "cover"
+    },
+    "orientations": "vertical,square",
+    "moods": "bold,cool",
+    "graphicalStyles": "photography",
+    "numberOfPeople": "one"
+  },
+  "pages/photography/album-birthday-mermaid": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2220680983",
+    "searchQuery": "little girl birthday party mermaid theme colorful celebration candid",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1270800218",
+      "https://img1.wsimg.com/isteam/getty/2209834840"
+    ],
+    "userModified": false,
+    "createdAt": "2026-06-25T20:54:42.311Z",
+    "lastUpdated": "2026-06-25T20:54:42.311Z",
+    "gettyId": "2220680983",
+    "alternativeGettyIds": [
+      "1270800218",
+      "2209834840"
+    ],
+    "requestedSize": {
+      "width": 600,
+      "height": 500,
+      "fit": "cover"
+    },
+    "orientations": "square,horizontal",
+    "moods": "vivid,warm",
+    "graphicalStyles": "photography"
+  },
+  "pages/photography/album-kelly-jackie": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1995180374",
+    "searchQuery": "group of women friends portrait outdoor candid warm lifestyle",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/811116180",
+      "https://img1.wsimg.com/isteam/getty/1210302430"
+    ],
+    "userModified": false,
+    "createdAt": "2026-06-25T20:54:45.195Z",
+    "lastUpdated": "2026-06-25T20:54:45.195Z",
+    "gettyId": "1995180374",
+    "alternativeGettyIds": [
+      "811116180",
+      "1210302430"
+    ],
+    "requestedSize": {
+      "width": 600,
+      "height": 500,
+      "fit": "cover"
+    },
+    "orientations": "horizontal,square",
+    "moods": "warm,natural",
+    "graphicalStyles": "photography",
+    "numberOfPeople": "group"
+  }
+}

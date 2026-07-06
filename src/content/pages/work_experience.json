@@ -1,0 +1,118 @@
+{
+  "hero": {
+    "eyebrow": "My Work Experience",
+    "heading": "My Work Experience"
+  },
+  "jobs": [
+    {
+      "id": "godaddy-css3",
+      "title": "Customer Service Specialist III",
+      "company": "GoDaddy",
+      "location": "Remote – Tempe, AZ",
+      "startDate": "March 2021",
+      "endDate": "Current",
+      "isCurrent": true,
+      "description": "The Customer Service Specialist III position at GoDaddy is a crucial role within the company, resolving internal issues, communicating with cross-functional teams to assist with customer escalations or technical issues and answering department specific questions for other departments. I help develop training materials for new employees and conduct training sessions. I answer emails from customers focusing on helping businesses create and maintain their websites and marketing strategies focusing on delivering visually appealing, functional, and user-friendly designs.",
+      "uniqueExperience": "My experience as part of multiple pilot programs is particularly valuable — it demonstrates my adaptability and willingness to innovate. Most recently, I was selected for the \"AI Builder Feedback Pilot,\" which is going well thus far. Previously, I was part of a pilot program that transitioned into a permanent team, where my feedback and contributions played a pivotal role in shaping the team's direction and growth.",
+      "achievements": "I have held a consistent standard of high quality of customer service which is proven by months of high NPS (Net Promoter Survey) scores. I received the Q3 Rockstar award in 2023 for best overall numbers in the department, and have been recognized for Consistent NPS Excellence from 2021 through the present.",
+      "previousRoles": [
+        {
+          "id": "css2",
+          "title": "Customer Service Specialist II",
+          "dates": "April 2024 – November 2024"
+        },
+        {
+          "id": "ws1",
+          "title": "Website Specialist I",
+          "dates": "March 2021 – April 2024"
+        }
+      ]
+    },
+    {
+      "id": "discover-csa",
+      "title": "Customer Service Agent",
+      "company": "Discover Financial Services",
+      "location": "Remote – Phoenix, AZ",
+      "startDate": "May 2020",
+      "endDate": "January 2021",
+      "isCurrent": false,
+      "description": "The Customer Service Agent position at Discover Financial Services is a vital role within the organization, centered around providing exceptional customer support to cardholders and clients of Discover's financial products and services. My responsibilities encompassed a wide range of tasks aimed at ensuring a positive and smooth experience for customers, including addressing account inquiries, billing questions, and assistance with financial transactions utilizing various software programs such as CRM systems.",
+      "uniqueExperience": "",
+      "achievements": "",
+      "previousRoles": []
+    },
+    {
+      "id": "gcc-labtech",
+      "title": "Lab Tech",
+      "company": "Glendale Community College",
+      "location": "Glendale, AZ",
+      "startDate": "August 2019",
+      "endDate": "May 2020",
+      "isCurrent": false,
+      "description": "The Lab Tech position at Glendale Community College was a critical role within the institution's technical support team, focused on providing assistance and supervision in the computer labs. My responsibilities extended to both hardware and software support including troubleshooting and installation of software, contributing to the smooth functioning of computer resources for students and faculty. I also provided detailed reports to responsible teams for all issues or events that occurred.",
+      "uniqueExperience": "",
+      "achievements": "",
+      "previousRoles": []
+    },
+    {
+      "id": "heritage-ta",
+      "title": "Student TA",
+      "company": "Heritage Elementary",
+      "location": "Peoria, AZ",
+      "startDate": "September 2019",
+      "endDate": "February 2020",
+      "isCurrent": false,
+      "description": "I volunteered with 5th grade students to assist in learning and understanding of materials. I provided one-on-one tutoring to students who needed additional help with coursework. I assisted the lead teacher in developing class schedule and adapted activities or lessons for diverse learners according to individual needs. I set up technology equipment and assisted with technical issues in the classroom.",
+      "uniqueExperience": "I helped to build 'Viking Ships' with the students that could stay afloat, travel a distance of 10ft using wind, and was within the building constraints of 12in × 12in × 12in. I helped them learn how to use their own engineering skills — when failure occurred during testing, I assisted children in understanding what went wrong and how they could fix it, encouraging them to use their own ideas to expand on the basics.",
+      "achievements": "",
+      "previousRoles": []
+    },
+    {
+      "id": "frys-cashier",
+      "title": "Cashier",
+      "company": "Fry's Food and Drug",
+      "location": "Glendale, AZ",
+      "startDate": "September 2017",
+      "endDate": "February 2019",
+      "isCurrent": false,
+      "description": "The Cashier position at Fry's Food and Drug was a vital role in ensuring a smooth and efficient checkout process for customers. I provided excellent customer service and handling cash, card or check transactions accurately and quickly while troubleshooting any technical issues with checkout machines. I worked at not only handling the job itself but at growing the small personal connections being in a community environment and making the store a more inviting place to shop for adults and children alike!",
+      "uniqueExperience": "",
+      "achievements": "",
+      "previousRoles": []
+    }
+  ],
+  "skills": {
+    "eyebrow": "Skills",
+    "heading": "My Skills",
+    "categories": [
+      {
+        "id": "languages",
+        "label": "Languages & Markup",
+        "items": ["HTML", "CSS", "JavaScript", "TypeScript", "Python", "Java", "C++", "SQL", "PHP", "Markdown"]
+      },
+      {
+        "id": "frameworks",
+        "label": "Frameworks & Libraries",
+        "items": ["React", "Node.js", "Express", "Tailwind CSS", "Bootstrap", "jQuery"]
+      },
+      {
+        "id": "tools",
+        "label": "Tools & Platforms",
+        "items": ["Git", "GitHub", "VS Code", "Figma", "Adobe Photoshop", "WordPress", "GoDaddy Website Builder", "Jira", "Slack"]
+      },
+      {
+        "id": "soft",
+        "label": "Professional Skills",
+        "items": ["Customer Service", "Technical Writing", "Training & Onboarding", "Cross-functional Collaboration", "Problem Solving", "Project Management"]
+      }
+    ]
+  },
+  "quote": {
+    "text": "The more that you read, the more things you will know. The more that you learn, the more places you'll go.",
+    "attribution": "— Dr. Seuss"
+  },
+  "cta": {
+    "label": "Education",
+    "href": "/education"
+  }
+}
